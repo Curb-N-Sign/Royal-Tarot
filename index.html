@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarot Reading</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>✦ Tarot Reading ✦</h1>
+    <p class="subtitle">Rider–Waite deck · choose a spread</p>
+  </header>
+
+  <section class="spread-picker">
+    <button class="spread-btn" data-spread="1">One Card</button>
+    <button class="spread-btn" data-spread="3">Three Card <span>Past · Present · Future</span></button>
+    <button class="spread-btn" data-spread="12">Year Ahead <span>12 cards, one per month</span></button>
+  </section>
+
+  <section id="reading" class="reading"></section>
+
+  <button id="reset-btn" class="reset-btn hidden">New Reading</button>
+
+  <footer>
+    <p>Click a card to reveal it. For entertainment purposes only.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
